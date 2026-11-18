@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width" />
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="description" content="CoderDojo 立川による、子どもと保護者のためのパスワード管理・フィッシング対策・SNSの安全ガイドです。" />
+	<meta name="robots" content="index,follow" />
+	<meta name="theme-color" content="#12b8b7" />
+	<title>ネットの安全（セキュリティ）｜CoderDojo 立川</title>
+	<link rel="canonical" href="https://coderdojotachikawa.github.io/pages/security.html" />
+	<link rel="stylesheet" type="text/css" media="all" href="./css/_reset.css" />
+	<link rel="stylesheet" type="text/css" media="all" href="./css/contents.css" />
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+	<script type="text/javascript" src="./libs/_util.js"></script>
+	<script type="text/javascript" src="./libs/contents.js"></script>
+</head>
+<body>
+
+<header class="site_topbar">
+	<div class="topbar_inner">
+		<a href="./" class="topbar_brand">
+			<img src="./images/symbol.png" width="36" height="36" alt="" />
+			<span>CoderDojo 立川</span>
+		</a>
+		<button type="button" class="topbar_toggle" aria-expanded="false" aria-controls="topbar_nav" aria-label="メニューを開く">
+			<span></span>
+			<span></span>
+			<span></span>
+		</button>
+		<nav id="topbar_nav" class="topbar_nav" aria-label="メインメニュー">
+			<ul class="topbar_nav_list">
+				<li><a href="./#about">道場について</a></li>
+				<li><a href="./#points">参加要項</a></li>
+				<li><a href="./#schedule">スケジュール</a></li>
+				<li class="has_submenu">
+					<button type="button" class="submenu_toggle" aria-expanded="false">
+						コンテンツ
+						<span class="submenu_arrow" aria-hidden="true"></span>
+					</button>
+					<ul class="topbar_submenu">
+						<li><a href="./topics.html">楽しめるテーマ</a></li>
+						<li><a href="./volunteer.html">メンター募集</a></li>
+						<li><a href="./browser.html">おすすめブラウザ</a></li>
+						<li><a href="./security.html">セキュリティ</a></li>
+					</ul>
+				</li>
+				<li class="topbar_nav_cta">
+					<a href="https://coderdojotachikawa.doorkeeper.jp/" target="_blank" rel="noopener noreferrer" class="topbar_cta">参加申込</a>
+				</li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+<div id="wrapper">
+	<div class="subpage_hero">
+		<p class="subpage_breadcrumb"><a href="./">トップページ</a> &gt; セキュリティ</p>
+		<h1 class="subpage_title">ネットの安全（セキュリティ）</h1>
+		<p class="subpage_lead">パスワードの守り方、あやしいサイトや連絡への対処、SNS投稿の注意点など、自分と家族を守るためのガイドです。</p>
+	</div>
+
+	<nav class="security_toc" aria-label="ページ内目次">
+		<p class="security_toc_title">目次</p>
+		<ul>
+			<li><a href="#sec-promises">パスワードとネットの安全 7つの約束</a></li>
+			<li><a href="#sec-causes">なぜ流出・乗っ取りが起きるの？</a></li>
+			<li><a href="#sec-suspicious">あやしいサイトや連絡に出会ったら</a></li>
+			<li><a href="#sec-sns">SNS・写真の投稿と居場所</a></li>
+			<li><a href="#sec-forms">フォーム・サイト・メールの注意</a></li>
+			<li><a href="#sec-myths">補足：昔の「常識」は今は効果がうすい</a></li>
+		</ul>
+	</nav>
+
+	<section id="sec-promises" class="security_section">
+		<div class="content_body">
+			<h2>パスワードとネットの安全 7つの約束</h2>
+			<p>最近、会社やお店から個人情報が流れ出る事件が続いています。自分と家族を守るために、次のことを確認してください。</p>
+
+			<h3>① パスワードを使い回さない（いちばん大事）</h3>
+			<p>1つのサイトから流れ出ると、同じパスワードを使っている他のサイトにも入られてしまいます。サイトごとに別のパスワードにしましょう。</p>
+
+			<h3>② 強いパスワードを作る</h3>
+			<ul class="security_list">
+				<li>12文字以上（お金・メールなど大事なものは15文字以上）</li>
+				<li>大文字・小文字・数字・記号をまぜる</li>
+				<li>文字の種類より「長さ」が効きます</li>
+			</ul>
+			<div class="security_callout_bad">✕ 弱い例：taro2014、password1、誕生日、名前、電話番号</div>
+			<div class="security_callout_good">◯ 強い例：Neko-Ringo-Umi-7Sora!（関係のない単語をつなげる）</div>
+
+			<p><strong>▼ 総当たりで破られるまでの時間（目安）</strong></p>
+			<div class="security_table_wrap">
+				<table class="security_table">
+					<thead>
+						<tr>
+							<th>文字の種類</th>
+							<th>8桁</th>
+							<th>12桁</th>
+							<th>15桁</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th>数字だけ</th>
+							<td>一瞬</td>
+							<td>10秒</td>
+							<td>3時間</td>
+						</tr>
+						<tr>
+							<th>英小文字だけ</th>
+							<td>2秒</td>
+							<td>11日</td>
+							<td>約500年</td>
+						</tr>
+						<tr>
+							<th>英大小文字</th>
+							<td>9分</td>
+							<td>約120年</td>
+							<td>約1700万年</td>
+						</tr>
+						<tr>
+							<th>英大小＋数字</th>
+							<td>36分</td>
+							<td>約1000年</td>
+							<td>約2億年</td>
+						</tr>
+						<tr>
+							<th>英大小＋数字＋記号</th>
+							<td>17時間</td>
+							<td>約15万年</td>
+							<td>1000億年以上</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<p class="security_note">
+				※ 流出したデータを高性能なパソコンで解析し、1秒に1000億回試す場合の計算です。<br />
+				※ 辞書にある単語やよく使われるパスワード（password、qwertyなど）は、長くても一瞬で破られます。<br />
+				※ 使い回していると、どれだけ強くても、別のサイトから流れ出た時点で意味がなくなります。
+			</p>
+
+			<h3>③ パスワードは「スマホの機能」で管理する（無料）</h3>
+			<ul class="security_list">
+				<li><strong>iPhone：</strong>「パスワード」アプリ</li>
+				<li><strong>Android：</strong>「Googleパスワードマネージャー」</li>
+			</ul>
+			<p>→ 強いパスワードを自動で作って覚えてくれます。</p>
+			<ul class="security_list">
+				<li><strong>スマホが苦手な人：</strong>紙のノートに書いて、家の中の決まった場所に保管（持ち歩かない、写真に撮らない）。使い回すより、ずっと安全です。</li>
+			</ul>
+			<div class="security_callout_bad">✕ やめよう：エクセル、スプレッドシート、メモアプリ、LINE、メールにそのまま書いて保存する（盗まれたら全部わかってしまいます）</div>
+
+			<h3>④ 大事なアカウントは「パスキー」と「予備」を用意する</h3>
+			<ul class="security_list">
+				<li><strong>パスキー：</strong>指紋や顔でログインする仕組み。偽サイトでは使えないので安全です。</li>
+				<li>スマホをなくしたときのために、2台目の端末にも登録するか、復旧コードを紙に書いて保管する。</li>
+				<li>パスキーが使えないサイトは「2段階認証」をオンにする。</li>
+			</ul>
+
+			<h3>⑤ 検索結果の「スポンサー」「広告」は開かない</h3>
+			<ul class="security_list">
+				<li>検索結果のいちばん上には広告が並び、本物そっくりの偽サイトがまぎれていることがあります。</li>
+				<li>銀行、通販、ゲームなどは、公式アプリかブックマークから開く。</li>
+				<li>Braveなど広告をブロックするブラウザも役に立ちますが、それだけでは防ぎきれません。アドレス（URL）も確認しましょう。</li>
+			</ul>
+
+			<h3>⑥ 「流出しました」「確認してください」という連絡をすぐ信じない</h3>
+			<p>流出のあとは、本物の会社を名乗るだましのメール、SMS、電話が増えます。リンクは開かず、公式アプリから自分で確かめましょう。</p>
+
+			<h3>⑦ いま一度、パスワードを見直す</h3>
+			<ul class="security_list">
+				<li>使い回しているものと、流出したサービスのものは今すぐ変更。お金・メール・SNSから順番に。</li>
+				<li>iPhoneの「パスワード」アプリや「Googleパスワードチェックアップ」で、流出や使い回しをチェックできます。</li>
+				<li>問題がなければ、定期的に変える必要はありません。</li>
+			</ul>
+
+			<div class="security_audience_grid">
+				<div class="security_audience_box is-kids">
+					<h4>子どものみなさんへ</h4>
+					<p>パスワードは友だちにも教えない。困ったときや変なメッセージが来たときは、すぐおうちの人や先生に相談しましょう。</p>
+				</div>
+				<div class="security_audience_box is-parents">
+					<h4>保護者の方へ</h4>
+					<p>お子さんのアカウントは家庭で一緒に管理し、パスワードの保管場所と相談のルールを決めておきましょう。</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="sec-causes" class="security_section">
+		<div class="content_body">
+			<h2>なぜ流出・乗っ取りが起きるの？</h2>
+
+			<h3>多い原因トップ3</h3>
+			<ul class="security_list">
+				<li>
+					<strong>1. 偽サイトにだまされる（フィッシング）</strong><br />
+					「荷物が届きません」「口座が止まります」などのメールやSMSから、本物そっくりの偽サイトに誘導されます。そこにIDやパスワード、確認コードを入力すると盗まれます。<br />
+					→ いちばん多い原因です。リンクは開かず、公式アプリやブックマークから開きましょう。
+				</li>
+				<li>
+					<strong>2. パスワードの使い回し</strong><br />
+					会社から流れ出たIDとパスワードが、他のサイトで機械的に試されます。<br />
+					→ 会社からの流出は防げません。でも、使い回していなければ被害は1つのサイトで止まります。
+				</li>
+				<li>
+					<strong>3. 怪しいアプリやソフトを入れる</strong><br />
+					公式ストア以外のアプリ、無料のゲームのチートやツール、怪しいブラウザの拡張機能などから、ログイン情報を盗むウイルスが入ります。<br />
+					→ アプリは公式ストアからだけ入れ、知らないものは入れない。
+				</li>
+			</ul>
+
+			<h3>スマホそのものを守る</h3>
+			<ul class="security_list">
+				<li>ロック解除の番号を人前で入力しない（盗み見に注意）。できるだけ顔認証か指紋を使う。</li>
+				<li>スマホを置きっぱなしにしない。</li>
+				<li>iPhoneは「盗難デバイスの保護」、Androidは「盗難防止」をオンにする。<br />
+					→ ロック解除の番号を知られても、パスワードを見るには顔認証か指紋が必要になります。</li>
+			</ul>
+
+			<h3>一番かんたんで効果が大きい対策：OSとアプリを最新にする</h3>
+			<p>ウイルスや攻撃の多くは、古いOSやアプリの弱点をねらってきます。「アップデートがあります」と出たら、後回しにせず更新しましょう。セキュリティ対策はどの機種にも最初から入っています。まずは、これと更新をきちんとすることが大切です。</p>
+			<ul class="security_list">
+				<li><strong>Windows：</strong>「Microsoft Defender」が最初から入っています。</li>
+				<li><strong>Mac：</strong>「XProtect」と「Gatekeeper」が最初から入っていて、危険なアプリを止めてくれます。アプリはApp Storeか、公式サイトから入れましょう。「開発元を確認できません」と出たら、開かないでください。</li>
+				<li><strong>iPhone：</strong>アプリはApp Storeからしか入れられず、アプリどうしが隔離されているので、ウイルス対策アプリはほぼ必要ありません。そのかわり「構成プロファイルをインストールしてください」と出たら、入れないでください。</li>
+				<li><strong>Android：</strong>「Google Play プロテクト」がアプリを確認しています。Playストア以外からアプリを入れないようにしましょう。</li>
+			</ul>
+
+			<h3>どれか1つではなく、重ねて守る</h3>
+			<ul class="security_list">
+				<li>偽サイトにだまされない</li>
+				<li>パスワードを使い回さない</li>
+				<li>パスキーや2段階認証を設定する</li>
+				<li>スマホを最新にしてロックする</li>
+			</ul>
+			<p>1つ破られても、次の守りで止められます。「完璧な対策は1つもないけれど、重ねれば狙われにくくなる」と覚えておきましょう。</p>
+		</div>
+	</section>
+
+	<section id="sec-suspicious" class="security_section">
+		<div class="content_body">
+			<h2>あやしいサイトや連絡に出会ったら</h2>
+
+			<h3>基本の3つ</h3>
+			<ul class="security_list">
+				<li><strong>1. 連絡しない</strong>（書いてある電話番号やアドレスに、こちらから連絡しない）</li>
+				<li><strong>2. お金を払わない</strong></li>
+				<li><strong>3. ひとりで解決しようとしない</strong>（すぐ家族・先生・相談窓口へ）</li>
+			</ul>
+
+			<h3>よくある場面と対処法</h3>
+			<ul class="security_list">
+				<li>
+					<strong>① 画面に「ウイルスに感染しました」「今すぐお電話ください」と出た（サポート詐欺）</strong><br />
+					偽の警告です。書いてある番号に電話しないでください。タブやブラウザを閉じれば消えます。閉じられないときは、ブラウザを強制終了するか、端末を再起動します。遠隔操作のアプリを入れるように言われても、絶対に入れないでください。
+				</li>
+				<li>
+					<strong>② 「登録完了。料金を払ってください」と出た（ワンクリック詐欺）</strong><br />
+					払う必要はありません。無視して閉じましょう。「退会はこちら」「間違いの方はご連絡を」にも連絡しないでください（連絡するとメールアドレスや電話番号が知られてしまいます）。
+				</li>
+				<li>
+					<strong>③ 「未払い料金があります」「荷物が届けられません」「口座を止めます」というメールやSMSが来た</strong><br />
+					リンクを開かない、書いてある番号に電話しない。心配なら、公式アプリか、自分で調べた公式窓口で確かめましょう。
+				</li>
+				<li>
+					<strong>④ 電話で「警察です」「銀行です」「役所です」と言われ、お金やカードの話をされた</strong><br />
+					すぐに電話を切ってください。かけ直すときは、自分で調べた公式の番号にかけます。警察・銀行・役所が、電話で振り込みやATMの操作、カードの受け取りを頼むことはありません。
+				</li>
+				<li>
+					<strong>⑤ 「ギフトカード（Apple・Google Play・Amazonなど）を買ってコードを教えて」と言われた</strong><br />
+					100％詐欺です。コードを教えた時点で、お金は戻ってきません。
+				</li>
+				<li>
+					<strong>⑥ SNSやゲームで「アイテムをあげる」「写真を送って」と言われた／送った写真をネタにおどされた</strong><br />
+					知らない人とはやりとりを続けないでください。おどされても、お金や写真を送らないでください。「誰にも言わないで」と言われたら、それこそ相談するべきサインです。すぐ大人に相談してください。
+				</li>
+			</ul>
+
+			<h3>もし入力してしまった・払ってしまったら（すぐに動くほど取り戻しやすい）</h3>
+			<ul class="security_list">
+				<li><strong>パスワードを入力した →</strong> すぐにパスワードを変える。同じパスワードを使っている他のサイトも変える。</li>
+				<li><strong>カード番号を入力した →</strong> カードの裏にある番号から、カード会社に連絡して止めてもらう。</li>
+				<li><strong>振り込んでしまった →</strong> すぐに自分の銀行に連絡する（相手の口座を止められることがあります）。そして警察へ。</li>
+				<li><strong>遠隔操作のアプリを入れてしまった →</strong> ネットを切って、アプリを消す。銀行やカード会社にも連絡する。</li>
+				<li>画面や、届いたメッセージのスクリーンショットを残しておく（相談のときに役立ちます）。</li>
+			</ul>
+
+			<h3>相談窓口</h3>
+			<div class="security_hotline">
+				<ul>
+					<li>警察の相談専用電話：<strong>#9110</strong>（緊急でお金をだまし取られそうなときは <strong>110番</strong>）</li>
+					<li>消費者ホットライン：<strong>188</strong>（いやや！）</li>
+					<li>IPA 情報セキュリティ安心相談窓口：<strong>03-5978-7509</strong>（ウイルスや偽の警告の相談）</li>
+				</ul>
+			</div>
+
+			<div class="security_audience_grid">
+				<div class="security_audience_box is-kids">
+					<h4>子どものみなさんへ</h4>
+					<p>怒られるかもしれない、と思っても大丈夫です。だまされた人は悪くありません。早く相談してくれるほど、大人は助けやすくなります。</p>
+				</div>
+				<div class="security_audience_box is-parents">
+					<h4>保護者の方へ</h4>
+					<p>お子さんから相談されたら、まず話してくれたことをほめてください。叱られると、次から相談しなくなってしまいます。</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="sec-sns" class="security_section">
+		<div class="content_body">
+			<h2>SNS・写真の投稿で、住んでいる場所や居場所がバレる</h2>
+
+			<h3>写真1枚から、ここまで分かってしまう</h3>
+			<ul class="security_list">
+				<li>電柱：住所の表示や管理番号から、場所がほぼ特定できます</li>
+				<li>住所の表示板、マンホール、バス停、駅名、お店の看板</li>
+				<li>窓やベランダからの景色（建物の並びや山の形で場所が分かる）</li>
+				<li>制服、名札、校章、体操服の名前、部活のユニフォーム</li>
+				<li>家の外観、表札、車のナンバー、宅配便の伝票</li>
+				<li>瞳やメガネ、鏡に映った景色（実際に、瞳に映った景色から最寄り駅を特定された事件があります）</li>
+			</ul>
+
+			<h3>1つ1つは平気でも、積み重なると特定される</h3>
+			<p>「最寄り駅」「学校の行事」「よく行くお店」「毎日の帰る時間」など、何回かの投稿を組み合わせると、住んでいる場所や生活のパターンが分かってしまいます。</p>
+
+			<h3>「いま」の投稿は特に危ない</h3>
+			<ul class="security_list">
+				<li>「今〇〇にいる」「家族で旅行中」は、居場所と「家が留守」を教えているのと同じです。</li>
+				<li>投稿は、その場所を離れてから、または帰ってから。</li>
+				<li>SNSのマップ機能や、位置情報を共有するアプリは、本当に信頼できる家族だけに限定するか、オフにする。</li>
+			</ul>
+
+			<h3>写真に入っている「位置情報」</h3>
+			<ul class="security_list">
+				<li>スマホの写真には、撮った場所の情報が記録されていることがあります。</li>
+				<li>多くのSNSは投稿時に消してくれますが、ファイルのまま送ったり共有したりすると残る場合があります。</li>
+				<li><strong>iPhone：</strong>共有するときに「オプション」から位置情報をオフにできます。カメラの位置情報は「設定 → プライバシーとセキュリティ → 位置情報サービス → カメラ」で止められます。</li>
+				<li><strong>Android：</strong>カメラアプリの設定で「位置情報タグ」をオフにできます。</li>
+			</ul>
+
+			<h3>「友だち限定」「消える投稿」でも安心しない</h3>
+			<p>スクリーンショットや保存で、いつでも外に広がります。一度ネットに出たものは、完全には消せないと考えましょう。</p>
+
+			<h3>投稿する前のチェック</h3>
+			<ul class="security_checklist">
+				<li>住所や学校が分かるもの（電柱、看板、制服、名札）が写っていないか</li>
+				<li>窓の外の景色や、映り込みはないか</li>
+				<li>今いる場所を、リアルタイムで知らせていないか</li>
+				<li>友だちや家族の顔や名前を、勝手に載せていないか</li>
+				<li>知らない人に見られても大丈夫な内容か</li>
+			</ul>
+
+			<div class="security_audience_grid">
+				<div class="security_audience_box is-kids">
+					<h4>子どものみなさんへ</h4>
+					<p>フルネーム、学校名、学年、誕生日、住んでいる地域を組み合わせて書かないようにしましょう。知らない人から「会おう」と言われても会わず、すぐ大人に相談してください。</p>
+				</div>
+				<div class="security_audience_box is-parents">
+					<h4>保護者の方へ</h4>
+					<p>お子さんの写真を投稿するときも、制服や名札、自宅周辺の景色が写っていないかを確認しましょう。行事の写真は、終わってから投稿するのがおすすめです。</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="sec-forms" class="security_section">
+		<div class="content_body">
+			<h2>フォーム利用・怪しいサイト・怪しいメールの注意</h2>
+
+			<h3>フォーム利用時の注意</h3>
+			<ul class="security_list">
+				<li>メールアドレスを複数つくり、サービス内容によって使い分ける</li>
+				<li>「捨てメアド」など、一時的なメールアドレスを提供してくれるサービスを活用する</li>
+				<li>会員登録が伴わないのに、メールアドレスや電話番号を聞いてくるサービスは利用しない</li>
+				<li>運用会社を事前に調べてから会員登録する（正式に存在する法人である／個人情報保護方針のページが用意されている／問い合わせ窓口がある／解約方法がきちんと明記されている）</li>
+				<li>フォームに入力する際は、最低限の情報のみにする（マンション名を書かない、必須項目以外は入力しないなど）</li>
+			</ul>
+
+			<h3>怪しいサイトは利用しない</h3>
+			<ul class="security_list">
+				<li>「https」から始まっていない</li>
+				<li>ドメインが表示言語と合っていない</li>
+				<li>マイナーな国のドメインになっている（.cn、.ru、.ci、.xyz）</li>
+				<li>本文がまともに読めないほど広告がある</li>
+				<li>アクセス直後にポップアップを出す</li>
+				<li>アクセス直後に別のページを開く</li>
+				<li>無駄に文章が長く、肝心の情報に辿り着かない</li>
+			</ul>
+
+			<h3>怪しいメールは開かない</h3>
+			<ul class="security_list">
+				<li>警察や役所、法人は（こちらのアクションが伴わない限り）いきなりメールを送って来ない</li>
+				<li>件名の主語が大きい（ご担当者様、ご関係者様など）</li>
+				<li>お金をあげる！プレゼントに当選した！格安で商品を提供する！など、美味しい話が書いてある</li>
+				<li>メールの送信者のアドレスが、明らかにおかしい（単語になっていない／ドメインが存在しない／法人を名乗っているのにフリーメールアドレスなど）</li>
+				<li>メール本文内のリンク先と送信者のメールアドレスでドメインが異なっている</li>
+				<li>法人を名乗っているのに、メールの返信先や問い合わせ先が明記されていない</li>
+			</ul>
+		</div>
+	</section>
+
+	<section id="sec-myths" class="security_section">
+		<div class="content_body">
+			<h2>補足：昔の「常識」は、今は効果がうすい</h2>
+
+			<h3>パスワードを定期的に変える → 今は「不要」</h3>
+			<ul class="security_list">
+				<li>変えるたびに「Pass2024→Pass2025」のような、少しだけ変えたパスワードになりがちで、かえって見破られやすくなります。</li>
+				<li>国の指針（総務省）や、アメリカの基準（NIST）でも、定期的な変更は求めなくなりました。</li>
+				<li>変えるべきなのは「流出したとき」「使い回しているとき」だけ。それ以外は、長くてサイトごとに違うパスワードを、ずっと使って大丈夫です。</li>
+			</ul>
+
+			<h3>パスワード付きzipをメールで送り、パスワードを別のメールで送る（PPAP） → 効果はほぼない</h3>
+			<ul class="security_list">
+				<li>同じメールの経路で送るので、1通目を盗み見られる状況なら、2通目のパスワードも盗み見られます。</li>
+				<li>暗号化したzipは、メールのウイルスチェックをすり抜けてしまいます。実際に、この形でウイルスをばらまく攻撃が流行しました。</li>
+				<li>国（内閣府など）は2020年にこのやり方をやめ、やめる企業も増えています。</li>
+				<li><strong>おすすめ：</strong>クラウドの共有リンク（相手を限定できるもの）で渡す。</li>
+			</ul>
+
+			<h3>ほかにも効果がうすいもの</h3>
+			<ul class="security_list">
+				<li><strong>「秘密の質問」（母親の旧姓、ペットの名前など）：</strong>SNSなどから調べられてしまいます。設定するなら、本当の答えではなく、パスワードのようなでたらめな文字にして、パスワード管理アプリに保存しましょう。</li>
+				<li><strong>「記号を必ず1つ入れる」ルール：</strong>「P@ssw0rd」のように、ありがちな形になるだけです。記号を入れるより、長くする方が効果があります。</li>
+			</ul>
+
+			<h3>今の考え方</h3>
+			<div class="security_callout_good">
+				「ルールを複雑にして人に覚えさせる」から、「仕組みで守る」へ。<br />
+				・パスワードは長く、サイトごとに違うものにする（管理はスマホの機能にまかせる）<br />
+				・パスキーや2段階認証を使う<br />
+				・OSとアプリを最新にする
+			</div>
+		</div>
+	</section>
+
+	<p class="subpage_back"><a href="./">トップページへ戻る</a></p>
+</div>
+
+<footer>
+	<p class="footer_sitemap"><a href="./sitemap.html">HTMLサイトマップ</a></p>
+	<address>
+		&#169;2026 Coder Dojo Tachikawa
+	</address>
+</footer>
+
+</body>
+</html>

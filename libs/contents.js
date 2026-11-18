@@ -3,9 +3,73 @@
 //////////////////////////////////////////
 $(function(){
 
+	initTopbar();
 	initContent();
 
 });
+
+const initTopbar = () =>{
+	const $topbar = $(".site_topbar");
+	if(!$topbar.length) return;
+
+	const $toggle = $topbar.find(".topbar_toggle");
+	const $submenus = $topbar.find(".has_submenu");
+
+	const closeAllSubmenus = () =>{
+		$submenus.removeClass("is-open");
+		$submenus.find(".submenu_toggle").attr("aria-expanded", "false");
+	};
+
+	const closeMenu = () =>{
+		$topbar.removeClass("is-open");
+		$toggle.attr("aria-expanded", "false").attr("aria-label", "メニューを開く");
+		closeAllSubmenus();
+	};
+
+	$toggle.on("click", function(e){
+		e.stopPropagation();
+		const isOpen = $topbar.toggleClass("is-open").hasClass("is-open");
+		$toggle
+			.attr("aria-expanded", isOpen ? "true" : "false")
+			.attr("aria-label", isOpen ? "メニューを閉じる" : "メニューを開く");
+		if(!isOpen){
+			closeAllSubmenus();
+		}
+	});
+
+	$topbar.find(".submenu_toggle").on("click", function(e){
+		e.stopPropagation();
+		const $parent = $(this).closest(".has_submenu");
+		const willOpen = !$parent.hasClass("is-open");
+		closeAllSubmenus();
+		if(willOpen){
+			$parent.addClass("is-open");
+			$(this).attr("aria-expanded", "true");
+		}
+	});
+
+	$topbar.find("a").on("click", function(){
+		closeMenu();
+	});
+
+	$(document).on("click", function(e){
+		if(!$(e.target).closest(".site_topbar").length){
+			closeMenu();
+		}
+	});
+
+	$(document).on("keydown", function(e){
+		if(e.key === "Escape"){
+			closeMenu();
+		}
+	});
+
+	$(window).on("resize", function(){
+		if(window.innerWidth > 920){
+			closeMenu();
+		}
+	});
+};
 
 
 const initContent = async () =>{
