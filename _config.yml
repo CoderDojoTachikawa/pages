@@ -44,6 +44,10 @@ plugins:
 # Excluded items can be processed by explicitly listing the directories or
 # their entries' file path in the `include:` list.
 #
+include:
+  - css/_reset.css
+  - libs/_util.js
+
 # exclude:
 exclude:
   - README.md
